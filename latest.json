@@ -1,8 +1,8 @@
 {
-  "build": 9,
-  "version": "0.9",
+  "build": 10,
+  "version": "0.9.1",
   "base": 1,
-  "size": 24732056,
-  "sha256": "1b3ddc9d5b1e0a2efe88456166e6235e1cf2147b433df24e9b7682e558224ef7",
+  "size": 24739444,
+  "sha256": "4c24263d142be8f9a66ecd7005396b0d4b5641eb839bfd146ccb29d96fc1d507",
   "file": "raw/download/AmeNoOkujo.pck"
 }

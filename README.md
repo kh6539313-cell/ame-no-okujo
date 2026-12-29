@@ -4,7 +4,7 @@
 
 ## 遊び方（Windows）
 
-1. [ダウンロードのページ](https://github.com/kh6539313-cell/ame-no-okujo/releases/latest)から、名前が「Windows.zip」で終わるファイルを取る
+1. [ダウンロードのページ](https://github.com/kh6539313-cell/ame-no-okujo/tree/download)から、名前が「Windows.zip」で終わるファイルを取る
 2. zipを右クリックして「すべて展開」
 3. 中の AmeNoOkujo.exe を開く
 

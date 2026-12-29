@@ -1,9 +1,29 @@
-# 雨の屋上 v0.13（お試し版）
+# 雨の屋上（協力FPS お試し版）
 
-**Windows:** 初めての人は [AmeNoOkujo_v0.13_Windows.zip](https://github.com/kh6539313-cell/ame-no-okujo/raw/download/AmeNoOkujo_v0.13_Windows.zip) をダウンロードして、「すべて展開」してから AmeNoOkujo.exe を開いてね。
+雨のネオン街の屋上で、ロボットの弾を剣ではじき返して、銃で撃ち抜くゲーム。1人でも、友達と2人でも遊べる。
 
-**Linux:** 初めての人は [AmeNoOkujo_v0.13_Linux.tar.gz](https://github.com/kh6539313-cell/ame-no-okujo/raw/download/AmeNoOkujo_v0.13_Linux.tar.gz) をダウンロードして、展開してから AmeNoOkujo.x86_64 を開いてね。64ビットのPCと、Vulkanが動くグラフィックのドライバーがいる。
+## 遊び方（Windows）
 
-v0.8からは、ゲームを開くだけで新しい版が自動で入る。WindowsとLinuxは混ざって一緒に遊べる。
+1. [ダウンロードのページ](https://github.com/kh6539313-cell/ame-no-okujo/tree/download)から、名前が「Windows.zip」で終わるファイルを取る
+2. zipを右クリックして「すべて展開」
+3. 中の AmeNoOkujo.exe を開く
 
-AmeNoOkujo.pck は自動更新用のファイルなので、ダウンロードしなくていい。
+「WindowsによってPCが保護されました」と出たら、「詳細情報」→「実行」。個人で作ったゲームで、発行元の登録がないために出る表示。
+
+## 遊び方（Linux）
+
+1. [ダウンロードのページ](https://github.com/kh6539313-cell/ame-no-okujo/tree/download)から、名前が「Linux.tar.gz」で終わるファイルを取る
+2. 右クリックして「ここに展開」（または `tar xzf` で展開）
+3. 中の AmeNoOkujo.x86_64 を開く。開かない時は、ターミナルで `./AmeNoOkujo.x86_64`
+
+必要なもの：64ビットのPCと、Vulkanが動くグラフィックのドライバー。Windowsの友達ともそのまま遊べる。
+
+## 新しい版
+
+2回目からはダウンロードしなくていい。ゲームを開くと、新しい版があれば自動で入る。
+
+操作や2人での遊び方は、zipの中の「はじめに読んでね.txt」にある。
+
+## 素材
+
+質感は ambientCG（CC0）、フォントは M PLUS 1 / Dela Gothic One / Chakra Petch（OFL）、エンジンは Godot（MIT）。くわしくはzipの中の CREDITS.txt に。

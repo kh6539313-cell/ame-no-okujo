@@ -1,8 +1,8 @@
 {
-  "build": 28,
-  "version": "0.26",
+  "build": 29,
+  "version": "0.27",
   "base": 1,
-  "size": 29190428,
-  "sha256": "bc29ebc37950c8f77dbe44bf2b0ed4b02c03b9034ab64c403fadd7e81515b77c",
+  "size": 35797588,
+  "sha256": "facb5aa608233e7f8b8e5a73632fda649bfd3acfd91240e51f4bd032467b2cc6",
   "file": "raw/download/AmeNoOkujo.pck"
 }
